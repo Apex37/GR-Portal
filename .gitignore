@@ -28,6 +28,8 @@ dist-ssr
 
 # Temporary and scratch test files
 scratch/
+__pycache__/
+*.pyc
 translated_*.pdf
 translated_*.json
 translated_*.png

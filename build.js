@@ -58,6 +58,11 @@ if (fs.existsSync('public')) {
   fs.cpSync('public', distDir, { recursive: true });
 }
 
+// Copy vector glossary data directory to dist if it exists
+if (fs.existsSync('data')) {
+  fs.cpSync('data', path.join(distDir, 'data'), { recursive: true });
+}
+
 // Ensure key logo assets and admin portal in root are copied to dist
 const rootAssets = [
   'mitra-emblem-clean.png',
